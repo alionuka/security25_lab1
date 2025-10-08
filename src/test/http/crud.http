@@ -1,0 +1,49 @@
+### GET ALL TASKS
+GET http://localhost:8080/api/v1/tasks
+###
+
+### GET ONE TASK
+GET http://localhost:8080/api/v1/tasks/2
+###
+
+### DELETE
+DELETE http://localhost:8080/api/v1/tasks/3
+###
+
+### CREATE ONE TASK
+POST http://localhost:8080/api/v1/tasks
+Content-Type: application/json
+
+{
+  "title": "task4",
+  "details": "details4",
+  "completed": true
+}
+###
+
+### UPDATE ONE TASK
+PUT http://localhost:8080/api/v1/tasks
+Content-Type: application/json
+
+{
+  "id": "2",
+  "title": "task22",
+  "details": "details22",
+  "completed": false
+}
+###
+
+### 1) Hello User
+GET http://localhost:8080/api/v1/tasks/hello/user
+Accept: text/plain
+
+
+### 2) Hello Admin
+GET http://localhost:8080/api/v1/tasks/hello/admin
+Accept: text/plain
+
+
+### 3) Hello Unknown
+GET http://localhost:8080/api/v1/tasks/hello/unknown
+Accept: text/plain
+

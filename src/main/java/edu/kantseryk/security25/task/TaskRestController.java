@@ -2,7 +2,6 @@ package edu.kantseryk.security25.task;
 
 import lombok.AllArgsConstructor;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.List;
 
 /*
@@ -52,6 +51,22 @@ public class TaskRestController {
     public Task setCompleted(@PathVariable String id, @PathVariable boolean value) {
         return service.markCompleted(id, value);
     }
+
+    @GetMapping("/hello/user")
+    public String helloUser() {
+        return "Hello User!";
+    }
+
+    @GetMapping("/hello/admin")
+    public String helloAdmin() {
+        return "Hello Admin!";
+    }
+
+    @GetMapping("/hello/unknown")
+    public String helloUnknown() {
+        return "Hello Unknown!";
+    }
+
 
 
 
